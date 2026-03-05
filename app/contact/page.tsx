@@ -209,10 +209,10 @@ const ContactPage = () => {
                         Send us an email anytime
                       </p>
                       <a
-                        href="mailto:info@propertyexperts.com.au"
+                        href="mailto:tim.lam@buildotcom.net"
                         className="mt-2 inline-block text-sm font-medium text-accent hover:underline"
                       >
-                        info@propertyexperts.com.au
+                        tim.lam@buildotcom.net
                       </a>
                     </div>
                   </div>
@@ -231,7 +231,7 @@ const ContactPage = () => {
                         href="tel:+61280000000"
                         className="mt-2 inline-block text-sm font-medium text-accent hover:underline"
                       >
-                        +61 2 8000 0000
+                        +61 479 033 056
                       </a>
                     </div>
                   </div>
